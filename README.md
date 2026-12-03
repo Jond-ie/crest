@@ -60,7 +60,7 @@ Downloads are on the **[Releases](../../releases)** page. Pick the one for your 
 |---|---|---|
 | **Jailbroken** (Rootless: Dopamine, palera1n…) | the **`.deb`**, or add **`https://jond-ie.github.io/repo`** in Sileo / Zebra | Everything. The repo gives you updates. |
 | **TrollStore** | **`Crest_….tipa`** | Everything, same as the jailbreak build. |
-| **Not jailbroken** | **`Crest_…-sideload.ipa`** with AltStore, SideStore, Sideloadly… | Sandboxed: see below. |
+| **Not jailbroken** | **`Crest_…-sideload.ipa`** with AltStore, SideStore, Sideloadly, or [BeamIPA (macOS)](https://beamipa.app/install?repo=Jond-ie/crest)… | Sandboxed: see below. |
 
 - **iOS 15 and up.** One build runs on every iPhone that can run iOS 15.
 - Don't put the `.tipa` on a phone that already has the `.deb`: they share an app ID. Pick one.
