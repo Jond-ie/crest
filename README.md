@@ -13,14 +13,17 @@ No streaming, no account, no tracking. Looks like hi-fi gear, not an Apple Music
 
 **[Website](https://jond-ie.github.io/repo/crest/)** · **[Download](../../releases)** · **[Sileo repo](https://jond-ie.github.io/repo)** · **[Report a bug](../../issues)** · **[X @Jond_ie](https://x.com/Jond_ie)**
 
-<img src="screenshots/player.png" width="24%"> <img src="screenshots/deck-tone.png" width="24%"> <img src="screenshots/deck-space.png" width="24%"> <img src="screenshots/equalizer.png" width="24%">
-<img src="screenshots/home.png" width="24%"> <img src="screenshots/library.png" width="24%"> <img src="screenshots/album.png" width="24%">
+<img src="screenshots/player.png" width="24%" alt="Now Playing in the Deck layout: acrylic panel, dot-matrix display, aluminium keys"> <img src="screenshots/stage.png" width="24%" alt="Stage layout: the song on a big LCD with a dot-matrix waveform"> <img src="screenshots/fullbleed.png" width="24%" alt="Full Bleed layout: the cover edge to edge"> <img src="screenshots/album.png" width="24%" alt="Album page in its cover's colours, the cover edge to edge">
+<img src="screenshots/home.png" width="24%" alt="Home: Last Played card with Resume and Shuffle, pinned albums, recently played"> <img src="screenshots/albums.png" width="24%" alt="Library: Albums, Artists, Songs, Playlists and Genres tabs over the album grid"> <img src="screenshots/artist.png" width="24%" alt="Artist page: picture, Play and Shuffle, top songs, albums"> <img src="screenshots/deck-tone.png" width="24%" alt="The Deck: EQ curve, knobs, presets, transitions and levelling">
+<img src="screenshots/customize.png" width="24%" alt="Customize: layouts, skins and colours with a live preview">
+
+<sub>Music in the screenshots, all CC BY 3.0 from the Internet Archive: knowsur, <i>Nana Wodori</i>; Meho, <i>Are We Alone</i> and <i>Hibernation</i>; Sciurid, <i>Burning Bright</i>; B.L.Underwood, <i>Electro Excursions for the Modern Age</i>; Yukiga Futte Uresii, <i>Halscape</i>; Mathias Klingner, <i>ODDyssey</i>; cdrx, <i>Moody Dancefloor</i>.</sub>
 
 </div>
 
 Crest plays **your own files**: no streaming, no account, no tracking.
 
-> **New in 1.1.3:** Crest no longer closes when a song ends with the phone locked. 1.1.2 added artist pages with Shuffle Albums, featured artists on their own page (Appears On), 2 to 6 album columns, and the song list scrolls to the playing song when you close Now Playing. 1.1.1 added the **Crest Music** folder in On My iPhone. The full list is in the [changelog](CHANGELOG.md).
+> **New in 1.1.4:** a **Customize** page with a live preview, three new Now Playing layouts (Deck, Stage, Full Bleed), album pages and Home in each cover's colours, Album Artists / Years / Composers, search filters, **Keep Playing** in Up Next, EQ per song or album, Lock Screen widgets, and CarPlay rebuilt. The full list is in the [changelog](CHANGELOG.md).
 > This repo holds the releases and the issue tracker; Crest's own source code isn't published.
 
 ### Highlights
@@ -59,11 +62,12 @@ Downloads are on the **[Releases](../../releases)** page. Pick the one for your 
 | Your phone | Get this | What you get |
 |---|---|---|
 | **Jailbroken** (Rootless: Dopamine, palera1n…) | the **`.deb`**, or add **`https://jond-ie.github.io/repo`** in Sileo / Zebra | Everything. The repo gives you updates. |
-| **TrollStore** | **`Crest_….tipa`** | Everything, same as the jailbreak build. |
-| **Not jailbroken** | **`Crest_…-sideload.ipa`** with AltStore, SideStore, Sideloadly… | Sandboxed: see below. |
+| **TrollStore** | **`Crest_1.1.4_TrollStore_1.tipa`** | Everything, same as the jailbreak build. |
+| **Not jailbroken** | **`Crest_1.1.4_Sideload_1.ipa`** with AltStore, SideStore, Sideloadly… | Sandboxed: see below. |
 
 - **iOS 15 and up.** One build runs on every iPhone that can run iOS 15.
-- Don't put the `.tipa` on a phone that already has the `.deb`: they share an app ID. Pick one.
+- **TrollStore is now its own app** (it can sit next to the jailbreak build). Coming from `Crest_1.1.3.tipa`: install the new file and open it once; it copies in your library, playlists and settings. Check them, then delete the old Crest. Coming from `Crest_1.1.3-ts.tipa`, it updates in place.
+- **Sideload** updates install over the copy you have; your music and playlists stay.
 
 > [!IMPORTANT]
 > **Sideload (and possibly TrollStore): add music with Wi-Fi Transfer for now.**
@@ -106,8 +110,13 @@ Sideloaded apps run in Apple's sandbox, so:
   - **Space**: balance, stereo width, reverb (room, hall, plate, church), tempo, mono and key lock.
 
 ### Library
-- Albums, artists, genres, folders and songs, search, **smart playlists** with rules, ratings, listening history
+- Albums, artists, album artists, years, composers, genres, folders and songs; **artist pages** with your most played
+  songs; an A–Z index on long lists.
+- **Search** with filters (format, Hi-Res, decade, Favourites, Unplayed), inside saved lyrics, and saved as a smart
+  playlist. **Smart playlists** with rules, automatic ones (Most Played, Never Played, Hi-Res…), listening history
   and stats.
+- **Up Next** with Undo, Select, Save as Playlist and **Keep Playing**: similar songs from your own library when the
+  queue runs out (nothing is sent online).
 - **Synced lyrics** (word by word where the file has it), a tag editor, and file info (format, bit depth, sample
   rate, bitrate).
 - Add music with **Wi-Fi Transfer** from any computer on the same network, or from the **Files** app (jailbreak
@@ -115,7 +124,9 @@ Sideloaded apps run in Apple's sandbox, so:
 
 ### Everything else
 - **Scrobbling** to ListenBrainz and Last.fm (off until you connect an account).
-- **Now Playing widget**, **CarPlay** (jailbreak / TrollStore), lock screen and Control Center controls.
+- **Now Playing widget**, **Lock Screen widgets** (iOS 16+), **CarPlay** (jailbreak / TrollStore), lock screen and
+  Control Center controls.
+- **Back up and restore** settings and library to one file; Shortcuts through `crest://` links.
 - Sleep timer (including "stop after this song"), visualizer and a stereo field view.
 
 ---
@@ -129,10 +140,12 @@ Crest is meant to feel like hi-fi gear you'd want on a shelf, not another flat l
 | **Style** | "Smoked Acrylic Hi-Fi": smoked glass panels over a near-black brushed base, spun-aluminium round keys, square-cut chips, and a dot-matrix display for the song title (bundled pixel font) |
 | **Accent colours** | Mint · Amber · Ice · Rose · Violet · Lime · Orange. The accent runs through the buttons, waveform, knob rings, glows and the dot-matrix ink |
 | **Base** | Graphite, or **OLED Black** for a fully black background |
-| **Album pages** | Take their colours from the cover art, the way iTunes 11 did |
+| **Customize** | Every look choice on one page with a live preview: layout, colours, background, the buttons under the keys, the mini player, Home and album pages. **Share as Skin** saves it as a `.crestskin` |
+| **Layouts** | **Deck** (acrylic faceplate), **Stage** (the song on a big LCD with a dot-matrix waveform), **Full Bleed** (the cover edge to edge) and **Minimal** |
+| **Album pages and Home** | Take their colours from the cover art; Full Bleed runs the album cover edge to edge |
+| **Cover shapes** | Square, a CD, or a vinyl record that turns while the song plays |
 | **No artwork?** | Crest generates a cover: an anodised metal plate with the album's initials and a colour stripe |
-| **VU meters** | Optional L/R meters under the waveform (Settings → Appearance; off by default, no cost when off) |
-| **Minimal Player** | A calm Now Playing: big plain type, bare keys, a thin waveform, no faceplate (Settings → Appearance) |
+| **VU meters** | Optional L/R meters under the waveform (Customize; off by default, no cost when off) |
 | **Feel** | Knobs with drag and detents, latching shuffle / repeat keys, haptics on the controls |
 
 ---
@@ -176,7 +189,7 @@ Automix is a DJ-style transition engine, not a plain crossfade.
 
 | Build | Tested |
 |---|---|
-| Jailbreak (Rootless and RootHide) | 1.1.3, 1.1.2, 1.1.1 and 1.1.0 on iOS 16.0.3 (XR); 1.1.0 also launched in an iOS 18.6.2 virtual iPhone; earlier versions on iOS 15.8.6 (A10), iOS 16.2 (A13), iOS 17.5.1 (A13) and iOS 18 (A13) |
+| Jailbreak (Rootless and RootHide) | 1.1.4 on iOS 16.0.3 (XR): every screen and the built-in self-test; 1.1.4 also installed, launched and passed the self-test in iOS 18.6.2, 26.6.2 and 27.0.1 virtual iPhones (RootHide); earlier versions on iOS 15.8.6 (A10), iOS 16.2 (A13), iOS 17.5.1 (A13) and iOS 18 (A13) |
 | TrollStore | Installs and runs |
 | Sideload | A stock iPhone on **iOS 27 beta**: installs, plays, Wi-Fi Transfer works |
 | Big libraries | 23,000 songs scanned, leaving the app mid-scan (iOS 17.5.1) |
@@ -185,17 +198,15 @@ Automix is a DJ-style transition engine, not a plain crossfade.
 ## What's next
 Nothing here is promised, and reports from other iPhones help most:
 - **CarPlay in a real car.** It hasn't been tried in one yet. If it acts up, **Settings → CarPlay → Share CarPlay Log** and attach it to an issue.
-- **Search in Classic**, with the click wheel.
 - **USB DAC reports:** if a song still shows **RESAMPLED** on a DAC that supports its rate, open an issue with the DAC's name.
 
-## Known issues (1.1.3)
-- 1.1.3 was only run on iOS 16 before release. The locked-phone fix was tested by making the next file unreadable, not on a locked iOS 15 phone.
-- Without Repeat One, if the next song's file still can't be opened when the current song ends, playback stops (Crest stays open). Unlock and press Play.
-- The Settings fix for 4-inch iPhones was checked at that screen width, not on a real 4-inch iPhone. If something looks wrong, open an issue.
-- One report of playback stopping after the song ends when the phone is locked (iPhone SE 1st gen, iOS 15, TrollStore; [#14](https://github.com/Jond-ie/crest/issues/14)). It doesn't happen on iOS 16; the cause isn't known yet.
+## Known issues (1.1.4)
+- 1.1.4 was run on a real iPhone on iOS 16 only; iOS 18, 26 and 27 were checked in virtual iPhones. Not tested on iOS 15 or 17 yet. If something looks wrong, open an issue.
+- CarPlay was rebuilt but hasn't been tried in a car yet. If it acts up, **Settings → CarPlay → Share CarPlay Log** and attach it to an issue.
+- Skins from 1.1.3 and earlier still open, without their pictures and fonts. The Classic (iPod) skin is gone.
+- One report of playback stopping after the song ends when the phone is locked (iPhone SE 1st gen, iOS 15, TrollStore; [#14](https://github.com/Jond-ie/crest/issues/14)). 1.1.3 added a retry; not confirmed fixed.
 - One report of 1.1.0 crashing at launch after updating from 1.0.0 on iOS 18.3.1 ([#5](https://github.com/Jond-ie/crest/issues/5)); the cause isn't known yet.
-- One report of a USB DAC staying on one rate (**RESAMPLED**) with Bit-Perfect on. 1.1.0 and later ask the DAC again and has **Ask Again** under Signal Path; not confirmed fixed.
-- CarPlay hasn't been tried in a car.
+- One report of a USB DAC staying on one rate (**RESAMPLED**) with Bit-Perfect on. **Ask Again** under Signal Path asks the DAC again; not confirmed fixed.
 - Files import on the sideload version hasn't been confirmed on a real sideload yet; **Wi-Fi Transfer** always works.
 
 ## Bugs and ideas

@@ -2,7 +2,49 @@
 
 Each version as published on the Jond_ie repo (https://jond-ie.github.io/repo/). Dates are when the package went up on the repo.
 
-## 1.1.3
+## 1.1.4 (2026-12-04)
+
+**New**
+
+- **Customize:** one page for how Crest looks, with a live preview. Layout, colours, background, the buttons under the keys, the mini player, Home's shelves and album pages. Choices the current layout doesn't use are dimmed, with a line saying why. Share as Skin turns your setup into a .crestskin file.
+- **Three Now Playing layouts:** Deck (an acrylic faceplate), Stage (the song on a big LCD with a dot-matrix waveform) and Full Bleed (the cover edge to edge), next to Minimal.
+- **Player buttons:** pick up to five tools for the row under the keys and put them in any order. The round keys can be five, three, or skip back 15 / forward 30 seconds for mixes and audiobooks.
+- **Home:** a Last Played card in the album's colours, shelves in any order, any smart playlist as a shelf, Pinned as a quick grid.
+- **Library:** Album Artists, Years and Composers tabs; albums filtered, sorted and shown as a list; artist pages with your most played songs; an A–Z index on long lists.
+- **Album pages:** each one takes its colours from the cover. Full Bleed runs the cover edge to edge; once you scroll, a bar with the cover and title takes over the top. Disc headings and more by the artist.
+- **Search:** filters for format, Hi-Res, decade, Favourites and Unplayed; search inside saved lyrics; save a search as a smart playlist.
+- **Up Next:** Undo, Select, Save as Playlist, By Album, a sleep timer key, and **Keep Playing**: when the queue runs out, similar songs from your own library carry on. Nothing is sent online.
+- **Automatic playlists:** Favourites, Most Played, Recently Played, Recently Added, Never Played, Long Tracks and Hi-Res.
+- **EQ for a song, album, folder or genre**, and a **volume limit per output**.
+- **Fade on Pause**, **hold Previous or Next to seek**, **Resume When Headphones Return** (off by default).
+- **Skins for the whole app**, with Get Skins in Settings. Skins are colours and choices only: Crest no longer loads pictures or fonts from them.
+- **Cover shapes:** a CD, or a vinyl record that turns while the song plays.
+- **Widgets:** Cover, Pinned and LCD Line for the Lock Screen (iOS 16 and later).
+- **Back up and restore** settings and library to one .crestbackup file. **Shortcuts** through crest:// links.
+- **If Crest crashes,** it says so on the next launch and offers a report to share. Nothing is sent by itself.
+
+**Changed**
+
+- **CarPlay** rebuilt: shuffle and repeat show their state, the playing song is marked, playlists and pins update as you change them, and connecting mid-song opens Now Playing.
+- Opening and closing Now Playing is quicker and follows your finger on a pull-down. Settings, Customize and album pages open quicker, and lists scroll without hitches.
+- Searching a big library is about twice as fast, sorting by title three times as fast (measured with 50,000 songs).
+- Text follows the Text Size setting; VoiceOver reads the song position and the round buttons by name; Reduce Motion stops sliding, spinning and bouncing.
+- Removed: the Classic (iPod) skin.
+
+**Fixed**
+
+- A song you hadn't played before started 6–10 dB louder than the rest ([#15](https://github.com/Jond-ie/crest/issues/15)).
+- A FLAC or Opus file with old-style tags or a damaged header could crash Crest on every launch.
+- Surround files whose sample rate had to change could crash Crest.
+- A song that won't open is skipped with a message instead of stopping the queue.
+- After a call, music only carries on if it was playing before it.
+- Opening Crest from a widget, a link or a skin file while it was closed only opened the app.
+- Picking a file (AutoEQ import, a cover, a skin) did nothing on some jailbreak installs.
+- The visualizer and VU needles ran about 0.2 s ahead of the sound on Bluetooth and in the car.
+
+TrollStore: the .tipa is now its own app. It copies in your library, playlists and settings from the old one the first time it opens. Check them, then delete the old Crest.
+
+## 1.1.3 (2026-11-27)
 
 - **Fixed:** Crest closed when a song ended with the phone locked, if the next song's file couldn't be opened at that moment. On Repeat One the song now plays again, and any other next song is tried again every few seconds while the current one plays. Thanks to EpicFrisian for the crash logs. (#14)
 
