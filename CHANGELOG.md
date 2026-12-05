@@ -2,6 +2,26 @@
 
 Each version as published on the Jond_ie repo (https://jond-ie.github.io/repo/). Dates are when the package went up on the repo.
 
+## 1.1.5 (2026-12-04)
+
+### New
+- **Get Info everywhere:** Get Info can be a player button (Customize → Buttons) and a cover gesture (tap, double-tap
+  or hold).
+- **Album pages:** ⋯ at the top right holds Select Songs, Edit Album Info and Add to Playlist (crest#17).
+- **Artist Separators** (Settings → Library): songs tagged "Alice/Bob" or "Alice & Bob" show under each artist. Type
+  the marks your tags use. Off until you set it (crest#17).
+- **Look for New Music on Open** (Settings → Library): turn it off and Crest opens with your library as it was, without
+  reading your folders. Rescan Library or pull down on a list to pick up new files (crest#17).
+- **Visualizer settings** (Settings → Visualizer): how often the look changes (or never), how strongly it reacts, and
+  colours from the album cover (crest#17).
+- **Song Info:** a Sample Rate row for every format, AAC and MP3 too (crest#17).
+
+### Fixed
+- On iOS 26, the TrollStore and sideload builds lost the Search field and showed a dark bar over the top of album
+  covers. Those two builds were made with a newer iOS SDK than the jailbreak build, so iOS 26 gave them its new
+  bar style, which Crest's own bars don't expect (crest#18). The jailbreak packages were not affected.
+- "1 albums", "1 minutes" and similar counts now read correctly.
+
 ## 1.1.4 (2026-12-04)
 
 **New**
