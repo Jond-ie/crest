@@ -2,6 +2,18 @@
 
 Each version as published on the Jond_ie repo (https://jond-ie.github.io/repo/). Dates are when the package went up on the repo.
 
+## 1.1.7 (2026-12-05)
+
+### New
+- **Crossfade Inside Albums** (Settings → Crossfade): when one album plays in order, its songs follow each other
+  without a gap, as the album was made. Turn this on to crossfade or Automix them too. Off by default (crest#20).
+  The Deck's Transition hint mentions the album rule.
+
+### Fixed
+- Playing a song whose cover iOS couldn't save as a small JPEG (for the widget, the Watch, downloaded artwork or
+  Edit Album Info) closed Crest on iOS 18. Covers are now saved as plain sRGB pictures, and a cover that still
+  can't be saved is skipped instead (crest#23).
+
 ## 1.1.6 (2026-12-05)
 
 ### Fixed
