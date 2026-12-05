@@ -2,6 +2,15 @@
 
 Each version as published on the Jond_ie repo (https://jond-ie.github.io/repo/). Dates are when the package went up on the repo.
 
+## 1.1.6 (2026-12-05)
+
+### Fixed
+- **iPhone Duo:** the sideload and TrollStore builds use the whole inner screen again. 1.1.5 showed them at normal
+  iPhone size there, because the build change that fixed iOS 26 also made the Duo treat Crest as an older app
+  (crest#19). iOS 26 keeps the 1.1.5 fix.
+- **Album pages (Centred cover):** a strip of the blurred cover no longer stays over Home for a moment after you go
+  back (crest#21).
+
 ## 1.1.5 (2026-12-04)
 
 ### New
