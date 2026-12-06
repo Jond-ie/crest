@@ -63,7 +63,7 @@ Downloads are on the **[Releases](../../releases)** page. Pick the one for your 
 |---|---|---|
 | **Jailbroken** (Rootless: Dopamine, palera1n…) | the **`.deb`**, or add **`https://jond-ie.github.io/repo`** in Sileo / Zebra | Everything. The repo gives you updates. |
 | **TrollStore** | **`Crest_1.1.7_TrollStore_1.tipa`** | Everything, same as the jailbreak build. |
-| **Not jailbroken** | **`Crest_1.1.7_Sideload_1.ipa`** with AltStore, SideStore, Sideloadly… | Sandboxed: see below. |
+| **Not jailbroken** | **`Crest_1.1.7_Sideload_1.ipa`** with AltStore, SideStore, Sideloadly, or [BeamIPA (macOS & Windows)](https://beamipa.app/install?repo=Jond-ie/crest)… | Sandboxed: see below. |
 
 - **iOS 15 and up.** One build runs on every iPhone that can run iOS 15.
 - **TrollStore is now its own app** (it can sit next to the jailbreak build). Coming from `Crest_1.1.3.tipa`: install the new file and open it once; it copies in your library, playlists and settings. Check them, then delete the old Crest. Coming from `Crest_1.1.3-ts.tipa`, it updates in place.
