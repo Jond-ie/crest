@@ -2,6 +2,12 @@
 
 Each version as published on the Jond_ie repo (https://jond-ie.github.io/repo/). Dates are when the package went up on the repo.
 
+## 1.1.8 (2026-12-07)
+
+### Fixed
+- With **Look for New Music on Open** off, Crest still read every music folder at launch if any album was split by a CUE sheet. It now opens with the saved library, CUE songs included (#25).
+- Tapping **Copy** in the "Crest closed unexpectedly" share sheet could close Crest later, when iOS read the copied report (seen on iOS 16.0.1). The share sheet no longer offers Copy; a new **Copy Report** button copies the report as plain text (#24).
+
 ## 1.1.7 (2026-12-05)
 
 ### New

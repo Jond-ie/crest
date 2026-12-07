@@ -23,7 +23,7 @@ No streaming, no account, no tracking. Looks like hi-fi gear, not an Apple Music
 
 Crest plays **your own files**: no streaming, no account, no tracking.
 
-> **New in 1.1.7:** Crossfade Inside Albums (Settings → Crossfade) mixes songs of one album played in order too, and a cover that iOS 18 couldn't save for the widget no longer closes Crest. 1.1.6 fixed the iPhone Duo inner screen and going back from Centred album pages; 1.1.5 added Get Info as a button or cover gesture, an album ⋯ menu, Artist Separators and more. 1.1.4 brought Customize, three new Now Playing layouts and much more. The full list is in the [changelog](CHANGELOG.md).
+> **New in 1.1.8:** with Look for New Music on Open off, Crest no longer reads every folder at launch when an album uses a CUE sheet, and the crash report gets a Copy Report button (Copy in its share sheet could close Crest later). 1.1.7 added Crossfade Inside Albums (Settings → Crossfade) mixes songs of one album played in order too, and a cover that iOS 18 couldn't save for the widget no longer closes Crest. 1.1.6 fixed the iPhone Duo inner screen and going back from Centred album pages; 1.1.5 added Get Info as a button or cover gesture, an album ⋯ menu, Artist Separators and more. 1.1.4 brought Customize, three new Now Playing layouts and much more. The full list is in the [changelog](CHANGELOG.md).
 > This repo holds the releases and the issue tracker; Crest's own source code isn't published.
 
 ### Highlights
@@ -62,8 +62,8 @@ Downloads are on the **[Releases](../../releases)** page. Pick the one for your 
 | Your phone | Get this | What you get |
 |---|---|---|
 | **Jailbroken** (Rootless: Dopamine, palera1n…) | the **`.deb`**, or add **`https://jond-ie.github.io/repo`** in Sileo / Zebra | Everything. The repo gives you updates. |
-| **TrollStore** | **`Crest_1.1.7_TrollStore_1.tipa`** | Everything, same as the jailbreak build. |
-| **Not jailbroken** | **`Crest_1.1.7_Sideload_1.ipa`** with AltStore, SideStore, Sideloadly… | Sandboxed: see below. |
+| **TrollStore** | **`Crest_1.1.8_TrollStore_1.tipa`** | Everything, same as the jailbreak build. |
+| **Not jailbroken** | **`Crest_1.1.8_Sideload_1.ipa`** with AltStore, SideStore, Sideloadly… | Sandboxed: see below. |
 
 - **iOS 15 and up.** One build runs on every iPhone that can run iOS 15.
 - **TrollStore is now its own app** (it can sit next to the jailbreak build). Coming from `Crest_1.1.3.tipa`: install the new file and open it once; it copies in your library, playlists and settings. Check them, then delete the old Crest. Coming from `Crest_1.1.3-ts.tipa`, it updates in place.
@@ -189,7 +189,7 @@ Automix is a DJ-style transition engine, not a plain crossfade.
 
 | Build | Tested |
 |---|---|
-| Jailbreak (Rootless and RootHide) | 1.1.7 checked by the built-in self-test on iOS 16.0.3 (XR) and in an iOS 18.6.2 virtual iPhone; 1.1.6 in an iOS 26.6.2 virtual iPhone (going back from album pages); 1.1.5 there too (Search, album pages, new settings); 1.1.4 on iOS 16.0.3 (XR): every screen and the built-in self-test; 1.1.4 also installed, launched and passed the self-test in iOS 18.6.2, 26.6.2 and 27.0.1 virtual iPhones (RootHide); earlier versions on iOS 15.8.6 (A10), iOS 16.2 (A13), iOS 17.5.1 (A13) and iOS 18 (A13) |
+| Jailbreak (Rootless and RootHide) | 1.1.8 on iOS 16.0.3 (XR): the saved library with a CUE album and the crash report buttons; 1.1.7 checked by the built-in self-test on iOS 16.0.3 (XR) and in an iOS 18.6.2 virtual iPhone; 1.1.6 in an iOS 26.6.2 virtual iPhone (going back from album pages); 1.1.5 there too (Search, album pages, new settings); 1.1.4 on iOS 16.0.3 (XR): every screen and the built-in self-test; 1.1.4 also installed, launched and passed the self-test in iOS 18.6.2, 26.6.2 and 27.0.1 virtual iPhones (RootHide); earlier versions on iOS 15.8.6 (A10), iOS 16.2 (A13), iOS 17.5.1 (A13) and iOS 18 (A13) |
 | TrollStore | Installs and runs |
 | Sideload | A stock iPhone on **iOS 27 beta**: installs, plays, Wi-Fi Transfer works |
 | Big libraries | 23,000 songs scanned, leaving the app mid-scan (iOS 17.5.1) |
@@ -200,8 +200,8 @@ Nothing here is promised, and reports from other iPhones help most:
 - **CarPlay in a real car** shows a black screen so far. If you try it, **Settings → CarPlay → Share CarPlay Log** and attach it to an issue.
 - **USB DAC reports:** if a song still shows **RESAMPLED** on a DAC that supports its rate, open an issue with the DAC's name.
 
-## Known issues (1.1.7)
-- The iOS 18 cover crash (crest#23) wasn't reproduced here; 1.1.7 skips a cover it can't save instead of closing. 1.1.5's new settings were checked in an iOS 26 virtual iPhone; the visualizer settings and Get Info as a button or gesture weren't tried with music playing yet. 1.1.4 was run on a real iPhone on iOS 16 only; iOS 18, 26 and 27 were checked in virtual iPhones. Not tested on iOS 15 or 17 yet. If something looks wrong, open an issue.
+## Known issues (1.1.8)
+- The crash report Copy crash (crest#24) wasn't reproduced here; 1.1.8 removes that Copy button. 1.1.5's new settings were checked in an iOS 26 virtual iPhone; the visualizer settings and Get Info as a button or gesture weren't tried with music playing yet. 1.1.4 was run on a real iPhone on iOS 16 only; iOS 18, 26 and 27 were checked in virtual iPhones. Not tested on iOS 15 or 17 yet. If something looks wrong, open an issue.
 - CarPlay shows a black screen in a real car so far (see "What's next" above).
 - Skins from 1.1.3 and earlier still open, without their pictures and fonts. The Classic (iPod) skin is gone.
 - One report of playback stopping after the song ends when the phone is locked (iPhone SE 1st gen, iOS 15, TrollStore; [#14](https://github.com/Jond-ie/crest/issues/14)). 1.1.3 added a retry; not confirmed fixed.
