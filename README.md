@@ -14,22 +14,24 @@ No streaming, no account, no tracking. Looks like hi-fi gear, not an Apple Music
 **[Website](https://jond-ie.github.io/repo/crest/)** · **[Download](../../releases)** · **[Sileo repo](https://jond-ie.github.io/repo)** · **[Report a bug](../../issues)** · **[X @Jond_ie](https://x.com/Jond_ie)**
 
 <img src="screenshots/player.png" width="24%" alt="Now Playing in the Deck layout: acrylic panel, dot-matrix display, aluminium keys"> <img src="screenshots/stage.png" width="24%" alt="Stage layout: the song on a big LCD with a dot-matrix waveform"> <img src="screenshots/fullbleed.png" width="24%" alt="Full Bleed layout: the cover edge to edge"> <img src="screenshots/album.png" width="24%" alt="Album page in its cover's colours, the cover edge to edge">
-<img src="screenshots/home.png" width="24%" alt="Home: Last Played card with Resume and Shuffle, pinned albums, recently played"> <img src="screenshots/albums.png" width="24%" alt="Library: Albums, Artists, Songs, Playlists and Genres tabs over the album grid"> <img src="screenshots/artist.png" width="24%" alt="Artist page: picture, Play and Shuffle, top songs, albums"> <img src="screenshots/deck-tone.png" width="24%" alt="The Deck: EQ curve, knobs, presets, transitions and levelling">
+<img src="screenshots/home.png" width="24%" alt="Home: Play All and Shuffle All, listening time and library numbers, pinned albums, recently played"> <img src="screenshots/albums.png" width="24%" alt="Library: Albums, Artists, Songs, Playlists and Genres tabs over the album grid"> <img src="screenshots/artist.png" width="24%" alt="Artist page: picture, Play and Shuffle, top songs, albums"> <img src="screenshots/deck-tone.png" width="24%" alt="The Deck: EQ curve, knobs, presets, transitions and levelling">
 <img src="screenshots/customize.png" width="24%" alt="Customize: layouts, skins and colours with a live preview">
+<img src="screenshots/book.png" width="24%" alt="An audiobook playing: the chapter title, Chapter 1 of 5, 15 s and 30 s skip keys, the next chapters below"> <img src="screenshots/books.png" width="24%" alt="The Books tab: a book with its author and the time left"> <img src="screenshots/settings.png" width="24%" alt="Settings in four groups: Look, Music, Connections and Crest">
 
-<sub>Music in the screenshots, all CC BY 3.0 from the Internet Archive: knowsur, <i>Nana Wodori</i>; Meho, <i>Are We Alone</i> and <i>Hibernation</i>; Sciurid, <i>Burning Bright</i>; B.L.Underwood, <i>Electro Excursions for the Modern Age</i>; Yukiga Futte Uresii, <i>Halscape</i>; Mathias Klingner, <i>ODDyssey</i>; cdrx, <i>Moody Dancefloor</i>.</sub>
+<sub>Music in the screenshots, all CC BY 3.0 from the Internet Archive: knowsur, <i>Nana Wodori</i>; Meho, <i>Are We Alone</i> and <i>Hibernation</i>; Sciurid, <i>Burning Bright</i>; B.L.Underwood, <i>Electro Excursions for the Modern Age</i>; Yukiga Futte Uresii, <i>Halscape</i>; Mathias Klingner, <i>ODDyssey</i>; cdrx, <i>Moody Dancefloor</i>. The audiobook is <i>The Happy Prince and Other Tales</i> from LibriVox (public domain).</sub>
 
 </div>
 
 Crest plays **your own files**: no streaming, no account, no tracking.
 
-> **New in 1.1.8:** with Look for New Music on Open off, Crest no longer reads every folder at launch when an album uses a CUE sheet, and the crash report gets a Copy Report button (Copy in its share sheet could close Crest later). 1.1.7 added Crossfade Inside Albums (Settings → Crossfade) mixes songs of one album played in order too, and a cover that iOS 18 couldn't save for the widget no longer closes Crest. 1.1.6 fixed the iPhone Duo inner screen and going back from Centred album pages; 1.1.5 added Get Info as a button or cover gesture, an album ⋯ menu, Artist Separators and more. 1.1.4 brought Customize, three new Now Playing layouts and much more. The full list is in the [changelog](CHANGELOG.md).
+> **New in 1.1.9:** audiobooks. .m4b books get their own Books tab, keep their place when you play music in between, and show the chapter on the player and the Lock Screen. ◀◀ and ▶▶ move by chapter, the skip keys jump 15 s back and 30 s ahead, Sleep Timer can stop at the end of a chapter, and each book keeps its own speed. Home has Play All, Shuffle All and your listening time, skins can be edited with a long-press, and Settings is in four groups. With Look for New Music on Open off, Crest no longer shows "Scanning…" at every launch. 1.1.8 fixed CUE albums being re-read at launch and the crash report Copy button. The full list is in the [changelog](CHANGELOG.md).
 > This repo holds the releases and the issue tracker; Crest's own source code isn't published.
 
 ### Highlights
 - **Bit-Perfect mode**: the file reaches your DAC or headphones untouched, proven sample for sample
 - **FLAC, ALAC, DSD, Opus and ~15 more formats**, each at its own sample rate
 - **The Deck**: EQ curve, knobs, reverb, tempo and key lock, one swipe up from the player
+- **Audiobooks** with chapters, your place kept and a speed for each book
 - **Automix**: beat-matched, tempo-matched DJ transitions that keep albums gapless
 - **16-band parametric EQ** with AutoEQ import and a separate EQ for every output
 - **Smoked Acrylic Hi-Fi** look with 7 accent colours and OLED Black
@@ -50,6 +52,7 @@ Crest plays **your own files**: no streaming, no account, no tracking.
 | have some songs way louder than others | evens them out with ReplayGain |
 | sing along | shows synced lyrics, word by word when the file has them |
 | have years of songs in the Music app | brings them in with your plays and favourites, no copies (jailbreak / TrollStore) |
+| listen to audiobooks | shows chapters, keeps your place and a speed for each book |
 | track what you listen to | scrobbles to ListenBrainz and Last.fm |
 | aren't jailbroken | has TrollStore and sideload builds |
 
@@ -62,8 +65,8 @@ Downloads are on the **[Releases](../../releases)** page. Pick the one for your 
 | Your phone | Get this | What you get |
 |---|---|---|
 | **Jailbroken** (Rootless: Dopamine, palera1n…) | the **`.deb`**, or add **`https://jond-ie.github.io/repo`** in Sileo / Zebra | Everything. The repo gives you updates. |
-| **TrollStore** | **`Crest_1.1.8_TrollStore_1.tipa`** | Everything, same as the jailbreak build. |
-| **Not jailbroken** | **`Crest_1.1.8_Sideload_1.ipa`** with AltStore, SideStore, Sideloadly… | Sandboxed: see below. |
+| **TrollStore** | **`Crest_1.1.9_TrollStore_1.tipa`** | Everything, same as the jailbreak build. |
+| **Not jailbroken** | **`Crest_1.1.9_Sideload_1.ipa`** with AltStore, SideStore, Sideloadly… | Sandboxed: see below. |
 
 - **iOS 15 and up.** One build runs on every iPhone that can run iOS 15.
 - **TrollStore is now its own app** (it can sit next to the jailbreak build). Coming from `Crest_1.1.3.tipa`: install the new file and open it once; it copies in your library, playlists and settings. Check them, then delete the old Crest. Coming from `Crest_1.1.3-ts.tipa`, it updates in place.
@@ -189,7 +192,7 @@ Automix is a DJ-style transition engine, not a plain crossfade.
 
 | Build | Tested |
 |---|---|
-| Jailbreak (Rootless and RootHide) | 1.1.8 on iOS 16.0.3 (XR): the saved library with a CUE album and the crash report buttons; 1.1.7 checked by the built-in self-test on iOS 16.0.3 (XR) and in an iOS 18.6.2 virtual iPhone; 1.1.6 in an iOS 26.6.2 virtual iPhone (going back from album pages); 1.1.5 there too (Search, album pages, new settings); 1.1.4 on iOS 16.0.3 (XR): every screen and the built-in self-test; 1.1.4 also installed, launched and passed the self-test in iOS 18.6.2, 26.6.2 and 27.0.1 virtual iPhones (RootHide); earlier versions on iOS 15.8.6 (A10), iOS 16.2 (A13), iOS 17.5.1 (A13) and iOS 18 (A13) |
+| Jailbreak (Rootless and RootHide) | 1.1.9 on iOS 16.0.3 (XR): the Books tab, chapters, Up Next, the new menus, paste in Get Info and the built-in self-test (RootHide not run on a phone this time); 1.1.8 on iOS 16.0.3 (XR): the saved library with a CUE album and the crash report buttons; 1.1.7 checked by the built-in self-test on iOS 16.0.3 (XR) and in an iOS 18.6.2 virtual iPhone; 1.1.6 in an iOS 26.6.2 virtual iPhone (going back from album pages); 1.1.5 there too (Search, album pages, new settings); 1.1.4 on iOS 16.0.3 (XR): every screen and the built-in self-test; 1.1.4 also installed, launched and passed the self-test in iOS 18.6.2, 26.6.2 and 27.0.1 virtual iPhones (RootHide); earlier versions on iOS 15.8.6 (A10), iOS 16.2 (A13), iOS 17.5.1 (A13) and iOS 18 (A13) |
 | TrollStore | Installs and runs |
 | Sideload | A stock iPhone on **iOS 27 beta**: installs, plays, Wi-Fi Transfer works |
 | Big libraries | 23,000 songs scanned, leaving the app mid-scan (iOS 17.5.1) |
@@ -200,7 +203,8 @@ Nothing here is promised, and reports from other iPhones help most:
 - **CarPlay in a real car** shows a black screen so far. If you try it, **Settings → CarPlay → Share CarPlay Log** and attach it to an issue.
 - **USB DAC reports:** if a song still shows **RESAMPLED** on a DAC that supports its rate, open an issue with the DAC's name.
 
-## Known issues (1.1.8)
+## Known issues (1.1.9)
+- Some audiobook parts haven't been tried with audio playing yet: End of Chapter stopping on time, ◀◀/▶▶ between chapters, the 10-second step back after a long pause, and Speed across a book split into several files. They're covered by the code and the self-test only.
 - The crash report Copy crash (crest#24) wasn't reproduced here; 1.1.8 removes that Copy button. 1.1.5's new settings were checked in an iOS 26 virtual iPhone; the visualizer settings and Get Info as a button or gesture weren't tried with music playing yet. 1.1.4 was run on a real iPhone on iOS 16 only; iOS 18, 26 and 27 were checked in virtual iPhones. Not tested on iOS 15 or 17 yet. If something looks wrong, open an issue.
 - CarPlay shows a black screen in a real car so far (see "What's next" above).
 - Skins from 1.1.3 and earlier still open, without their pictures and fonts. The Classic (iPod) skin is gone.

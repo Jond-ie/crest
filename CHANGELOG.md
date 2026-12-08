@@ -2,51 +2,107 @@
 
 Each version as published on the Jond_ie repo (https://jond-ie.github.io/repo/). Dates are when the package went up on the repo.
 
+## 1.1.9 (2026-12-08)
+
+**New**
+
+- **Home:** one Play All and one Shuffle All, then a stats panel: your listening time with a bar per day or month,
+  next to up to three library numbers. Choose the time (All Time, Last 7 Days, Last 30 Days, This Year) and the
+  numbers in Customize → Home. Tap the panel for Your Listening.
+- **Home:** the Last Played card is off, because the mini player already shows that song. Turn it back on in
+  Customize → Home → Shelves. Your Library now sits at the top, and Pinned shows covers like the other shelves.
+  With nothing pinned, Pinned shows a one-line tip on how to pin; × closes it for good.
+- **Audiobooks:** .m4b files are read, and a Books tab appears once you have a book. Books stay out of Albums,
+  Artists, Songs, Search, Home and the stats; they only show in Books. A book picks up where you stopped, even in
+  a book split over several files, and the player's ⋯ menu lists its chapters.
+- **Chapters in the player:** a book with chapters shows the chapter's name in the player, the mini player and on
+  the Lock Screen, and the progress bar and times cover the chapter. Up Next lists the chapters still to come (tap one
+  to go there), on the player and on the full Up Next screen, and Lyrics shows the whole chapter list.
+- **A book keeps its place:** switch to music and come back whenever you like. Only finishing a book clears its
+  place; restarting it by accident no longer does, and lots of long songs can't push it out.
+- **Book controls:** ◀◀ and ▶▶ step through chapters (◀◀ goes to the start of the chapter first). The skip
+  buttons jump 15 s back and 30 s ahead. Sleep Timer has **End of Chapter**. **Speed** (0.75× to 2×) in the ⋯ menu
+  is kept per book, and music keeps its own. After a pause of 10 minutes or more, a book steps back 10 seconds so
+  you can find your place.
+- **Up Next:** swipe up on the Up Next tray under the player to open the full Up Next screen. For a book it shows the
+  chapter you're in and how many chapters and how much time are left.
+- **Pasting works** in Get Info and every other text field (jailbreak build).
+- **Tidier ⋯ menu and Customize:** VU Meters shows only on Deck, Bookmarks only for books and long tracks, and
+  Signal Path only where the format line can't be tapped. Customize has far less explanatory text, and the Minimal
+  options show only on Minimal.
+- **Skins:** the list shows a small preview of each skin. Long-press one to edit its colours, reset it, save it as a
+  new skin, share it or delete it. Turning a skin off or resetting it can be undone for a few seconds.
+- **Settings** is split into pages: Look, Music, Connections and Crest.
+- **Minimal:** Hide Buttons and Cover Edge to Edge, in Customize (crest#27).
+- The selected tab in the tab bar is easier to see.
+
+**Fixed**
+
+- With **Look for New Music on Open** off, Crest still showed "Scanning…" at every launch and rebuilt the Folders
+  view, which took a long time on big libraries. It now opens straight to the saved library (crest#25).
+- **Full Bleed album pages:** long album titles are smaller and wrap to two lines instead of running off the
+  screen (crest#26).
+- Changing the layout or a colour while a skin was on turned the skin off or undid your changes to it.
+- Settings didn't show a change made somewhere else (a skin, a Customize option) until you closed and reopened it.
+- The queue could be lost if Crest was closed before it finished loading your library.
+- With Shuffle and Repeat All on, Next at the end of the queue started the same order again. It reshuffles now.
+- Turning Shuffle on during the last song, then off again later, brought back an old order.
+- Changing Crossfade length or Crossfade Inside Albums while a song played could cut the next song short.
+- A song whose length couldn't be read counted as played the moment it started. It now counts after 4 minutes.
+- Albums with a different artist on each song (compilations) now play without gaps between songs.
+- Wi-Fi Transfer waits longer after each round of wrong PINs.
+- Jumping somewhere while paused (a chapter, a bookmark) and then closing Crest brought you back to the old spot.
+- The Bookmarks list in the ⋯ menu read from the last bookmark up, and the Sleep Timer list from 90 minutes down.
+- Tapping a book in Books while it was already loaded started it again from the beginning.
+- **Play from the Start** on a book now clears its saved place in every part of the book, so it really starts over.
+  Bookmarks stay.
+- A pinned book showed on Home and the CarPlay Home screen. On a book, the ⋯ menu says Go to Book and has no Pin.
+- Restoring a backup on a phone whose music folder sits somewhere else lost book places, bookmarks and book speeds.
+- Album EQ presets could be lost when Crest updated how it names albums.
+- If copying your library from the old version failed, Crest never tried again.
+- Dragging the Crossfade slider while a song played could make the app stutter.
+- A crash caused by running out of stack left no crash report.
+- After you saved new tags in Get Info, the player, the mini player and the Lock Screen kept the song's old title
+  until the next song.
+
 ## 1.1.8 (2026-12-07)
 
-### Fixed
-- With **Look for New Music on Open** off, Crest still read every music folder at launch if any album was split by a CUE sheet. It now opens with the saved library, CUE songs included (#25).
-- Tapping **Copy** in the "Crest closed unexpectedly" share sheet could close Crest later, when iOS read the copied report (seen on iOS 16.0.1). The share sheet no longer offers Copy; a new **Copy Report** button copies the report as plain text (#24).
+**Fixed**
+
+- With **Look for New Music on Open** off, Crest still read every music folder at launch if any album was split by a CUE sheet. It now opens with the saved library, CUE songs included (crest#25).
+- Tapping **Copy** in the "Crest closed unexpectedly" share sheet could close Crest later, when iOS read the copied report (seen on iOS 16.0.1). The share sheet no longer offers Copy; a new **Copy Report** button copies the report as plain text (crest#24).
 
 ## 1.1.7 (2026-12-05)
 
-### New
-- **Crossfade Inside Albums** (Settings → Crossfade): when one album plays in order, its songs follow each other
-  without a gap, as the album was made. Turn this on to crossfade or Automix them too. Off by default (crest#20).
-  The Deck's Transition hint mentions the album rule.
+**New**
 
-### Fixed
-- Playing a song whose cover iOS couldn't save as a small JPEG (for the widget, the Watch, downloaded artwork or
-  Edit Album Info) closed Crest on iOS 18. Covers are now saved as plain sRGB pictures, and a cover that still
-  can't be saved is skipped instead (crest#23).
+- **Crossfade Inside Albums** (Settings → Crossfade): when one album plays in order, its songs follow each other without a gap, as the album was made. Turn this on to crossfade or Automix them too. Off by default (crest#20). The Deck's Transition hint mentions the album rule.
+
+**Fixed**
+
+- Playing a song whose cover iOS couldn't save as a small JPEG (for the widget, the Watch, downloaded artwork or Edit Album Info) closed Crest on iOS 18. Covers are now saved as plain sRGB pictures, and a cover that still can't be saved is skipped instead (crest#23).
 
 ## 1.1.6 (2026-12-05)
 
-### Fixed
-- **iPhone Duo:** the sideload and TrollStore builds use the whole inner screen again. 1.1.5 showed them at normal
-  iPhone size there, because the build change that fixed iOS 26 also made the Duo treat Crest as an older app
-  (crest#19). iOS 26 keeps the 1.1.5 fix.
-- **Album pages (Centred cover):** a strip of the blurred cover no longer stays over Home for a moment after you go
-  back (crest#21).
+**Fixed**
+
+- **iPhone Duo:** the sideload and TrollStore builds use the whole inner screen again. 1.1.5 showed them at normal iPhone size there, because the build change that fixed iOS 26 also made the Duo treat Crest as an older app (crest#19). iOS 26 keeps the 1.1.5 fix.
+- **Album pages (Centred cover):** a strip of the blurred cover no longer stays over Home for a moment after you go back (crest#21).
 
 ## 1.1.5 (2026-12-04)
 
-### New
-- **Get Info everywhere:** Get Info can be a player button (Customize → Buttons) and a cover gesture (tap, double-tap
-  or hold).
+**New**
+
+- **Get Info everywhere:** Get Info can be a player button (Customize → Buttons) and a cover gesture (tap, double-tap or hold).
 - **Album pages:** ⋯ at the top right holds Select Songs, Edit Album Info and Add to Playlist (crest#17).
-- **Artist Separators** (Settings → Library): songs tagged "Alice/Bob" or "Alice & Bob" show under each artist. Type
-  the marks your tags use. Off until you set it (crest#17).
-- **Look for New Music on Open** (Settings → Library): turn it off and Crest opens with your library as it was, without
-  reading your folders. Rescan Library or pull down on a list to pick up new files (crest#17).
-- **Visualizer settings** (Settings → Visualizer): how often the look changes (or never), how strongly it reacts, and
-  colours from the album cover (crest#17).
+- **Artist Separators** (Settings → Library): songs tagged "Alice/Bob" or "Alice & Bob" show under each artist. Type the marks your tags use. Off until you set it (crest#17).
+- **Look for New Music on Open** (Settings → Library): turn it off and Crest opens with your library as it was, without reading your folders. Rescan Library or pull down on a list to pick up new files (crest#17).
+- **Visualizer settings** (Settings → Visualizer): how often the look changes (or never), how strongly it reacts, and colours from the album cover (crest#17).
 - **Song Info:** a Sample Rate row for every format, AAC and MP3 too (crest#17).
 
-### Fixed
-- On iOS 26, the TrollStore and sideload builds lost the Search field and showed a dark bar over the top of album
-  covers. Those two builds were made with a newer iOS SDK than the jailbreak build, so iOS 26 gave them its new
-  bar style, which Crest's own bars don't expect (crest#18). The jailbreak packages were not affected.
+**Fixed**
+
+- On iOS 26, the TrollStore and sideload builds lost the Search field and showed a dark bar over the top of album covers. Those two builds were made with a newer iOS SDK than the jailbreak build, so iOS 26 gave them its new bar style, which Crest's own bars don't expect (crest#18). The jailbreak packages were not affected.
 - "1 albums", "1 minutes" and similar counts now read correctly.
 
 ## 1.1.4 (2026-12-04)
@@ -80,7 +136,7 @@ Each version as published on the Jond_ie repo (https://jond-ie.github.io/repo/).
 
 **Fixed**
 
-- A song you hadn't played before started 6–10 dB louder than the rest ([#15](https://github.com/Jond-ie/crest/issues/15)).
+- A song you hadn't played before started 6–10 dB louder than the rest (crest#15).
 - A FLAC or Opus file with old-style tags or a damaged header could crash Crest on every launch.
 - Surround files whose sample rate had to change could crash Crest.
 - A song that won't open is skipped with a message instead of stopping the queue.
@@ -89,29 +145,27 @@ Each version as published on the Jond_ie repo (https://jond-ie.github.io/repo/).
 - Picking a file (AutoEQ import, a cover, a skin) did nothing on some jailbreak installs.
 - The visualizer and VU needles ran about 0.2 s ahead of the sound on Bluetooth and in the car.
 
-TrollStore: the .tipa is now its own app. It copies in your library, playlists and settings from the old one the first time it opens. Check them, then delete the old Crest.
-
 ## 1.1.3 (2026-11-27)
 
-- **Fixed:** Crest closed when a song ended with the phone locked, if the next song's file couldn't be opened at that moment. On Repeat One the song now plays again, and any other next song is tried again every few seconds while the current one plays. Thanks to EpicFrisian for the crash logs. (#14)
+- **Fixed:** Crest closed when a song ended with the phone locked, if the next song's file couldn't be opened at that moment. On Repeat One the song now plays again, and any other next song is tried again every few seconds while the current one plays. Thanks to EpicFrisian for the crash logs.
 
-## 1.1.2
+## 1.1.2 (2026-11-26)
 
-- **Artist pages:** Play, Shuffle and Shuffle Albums. Shuffle Albums plays the artist's albums in a random order, each one start to finish. (#11)
-- **Featured artists:** a song tagged "Artist A feat. Artist B" sits with the rest of Artist A's songs, and shows under **Appears On** on Artist B's page. (#7)
-- **Tap the artist** on an album page to open their page. (#8)
-- **Album columns:** the grid button on Albums and artist pages picks Automatic or 2 to 6 columns. (#10)
-- **Back to the playing song:** swipe Now Playing down and the song list behind it scrolls to the playing song. (#9)
-- **Fixed:** levelling sometimes skipped the next song (#6), and Settings was cut off on 4-inch iPhones (#13). Tempo is greyed out while Bit-Perfect is on, since Bit-Perfect plays songs untouched (#12).
+- **Artist pages:** Play, Shuffle and Shuffle Albums. Shuffle Albums plays the artist's albums in a random order, each one start to finish.
+- **Featured artists:** a song tagged "Artist A feat. Artist B" sits with the rest of Artist A's songs, and shows under **Appears On** on Artist B's page.
+- **Tap the artist** on an album page to open their page.
+- **Album columns:** the grid button on Albums and artist pages picks Automatic or 2 to 6 columns.
+- **Back to the playing song:** swipe Now Playing down and the song list behind it scrolls to the playing song.
+- **Fixed:** levelling sometimes skipped the next song, and Settings was cut off on 4-inch iPhones. Tempo is greyed out while Bit-Perfect is on, since Bit-Perfect plays songs untouched.
 
-## 1.1.1
+## 1.1.1 (2026-11-17)
 
-- **Crest Music folder** (jailbreak and TrollStore): music in **On My iPhone → Crest Music** in the Files app plays in Crest, and Add from Files and Wi-Fi Transfer copy into it. **Open Crest's Folder** under Library → Add Music opens it in Files.
-- **Fixed:** songs put in the old "Crest" folder in Files never showed up; the jailbroken app isn't allowed to read that folder. Move them into Crest Music. (#4)
+- **Crest Music folder:** music in **On My iPhone → Crest Music** in the Files app plays in Crest, and Add from Files and Wi-Fi Transfer copy into it. **Open Crest's Folder** under Library → Add Music takes you there.
+- **Fixed:** songs put in the old "Crest" folder in Files never showed up; the jailbroken app isn't allowed to read that folder. Move them into Crest Music.
 - **Small screens:** on the iPhone SE (1st gen) and other 4-inch iPhones, the cover on Now Playing is bigger and the keys are smaller.
 - **A new library** shows Add from Files and Wi-Fi Transfer buttons on Home.
 
-## 1.1.0
+## 1.1.0 (2026-11-10)
 
 - **Car Mode** (Minimal player): the cover edge to edge, then only the song and the scrubber. Tap with two fingers to play or pause; double-tap with two fingers to go in or out.
 - **Cover art download:** missing covers are looked up on the iTunes Store and the Cover Art Archive. Get Info → Change Artwork → Find Online lets you pick one.
@@ -135,14 +189,14 @@ TrollStore: the .tipa is now its own app. It copies in your library, playlists a
 - **CarPlay log:** if CarPlay acts up, Settings → CarPlay → Share CarPlay Log and send it in an issue.
 - **VU Meters** now also shows greyed out in the Classic player, with the reason.
 
-## 1.1.0~beta4.1
+## 1.1.9~beta4.1
 
 - **Fixed:** Beta 4 shipped with the plain fallback screens on iOS 15 to 17 (the newer look didn't load). 4.1 brings the normal screens back everywhere.
 - **VU meters in the Minimal Player:** the ⋯ menu now shows the VU Meters item greyed out with the reason (they only fit the Crest Player). It was missing on iOS 15.
 - **Files import on sideloads:** picking music in Files now shows the import and the result, and the picker accepts every audio type. Still needs testing on a real sideload.
 - **Plus Beta 4:** shuffle an artist from Search, no 50-song search limit, covers you add show right away.
 
-## 1.1.0~beta4
+## 1.1.9~beta4
 
 - **Shuffle an artist:** a shuffle button next to each artist in Search plays all their songs, from every album, in random order.
 - **More search results:** songs in Search no longer stop at 50.
@@ -150,7 +204,7 @@ TrollStore: the .tipa is now its own app. It copies in your library, playlists a
 
 Thanks to HalfManHalfDragon on Discord for these.
 
-## 1.1.0~beta3
+## 1.1.9~beta3
 
 - **Bit-Perfect mode:** your songs reach the output exactly as they are in the file, with nothing in between. Tested sample for sample. A **BIT-PERFECT** label shows when it really is, and tapping the format chips on Now Playing tells you why when it isn't (Settings → Bit-Perfect).
 - **Minimal Player:** a calm, big-type layout for Now Playing, if you prefer it (Settings → Appearance).
