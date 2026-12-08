@@ -11,7 +11,7 @@ No streaming, no account, no tracking.
 ![TrollStore](https://img.shields.io/badge/TrollStore-.tipa-555)
 ![Sideload](https://img.shields.io/badge/sideload-.ipa-555)
 
-**[Website](https://jond-ie.github.io/repo/crest/)** · **[Download](../../releases)** · **[Sileo repo](https://jond-ie.github.io/repo)** · **[Report a bug](../../issues)** · **[X @Jond_ie](https://x.com/Jond_ie)**
+**[Website](https://jond-ie.github.io/repo/crest/)** · **[Download](../../releases)** · **[Sileo repo](https://jond-ie.github.io/repo)** · **[Report a bug](../../issues)** · **[Discord](https://discord.gg/PGwp7q2xW2)** · **[X @Jond_ie](https://x.com/Jond_ie)**
 
 <img src="screenshots/home.png" width="24%" alt="Home: Play All and Shuffle All, listening time, library numbers, a pinned album and Recently Played"> <img src="screenshots/book.png" width="24%" alt="An audiobook playing: the chapter title, Chapter 1 of 5, 15 s and 30 s skip keys, the next chapters below"> <img src="screenshots/book-upnext.png" width="24%" alt="Up Next for a book: 4 more chapters, 1 h 20 m, each chapter with its length"> <img src="screenshots/books.png" width="24%" alt="The Books tab: a book with its author and the time left">
 <img src="screenshots/skins.png" width="24%" alt="Skins: four installed skins, Get Skins and Install from Files"> <img src="screenshots/edit-colours.png" width="24%" alt="Editing a skin's colours: Accent, Background, Panel, Panel Edge, Keys, Key Icons, Display Text and cover corners"> <img src="screenshots/settings.png" width="24%" alt="Settings in four groups: Look, Music, Connections and Crest">
@@ -146,6 +146,8 @@ Automix blends songs the way a DJ would. Albums stay gapless with it on.
 ## Bugs and ideas
 
 Open an **[issue](../../issues)** with the build (`.deb`, `.tipa` or sideload `.ipa`), your iOS version and what happened. For a file that won't play or sounds wrong, add its format from Get Info.
+
+Quick questions, or not sure it's a bug: ask in #help on the [Discord](https://discord.gg/PGwp7q2xW2).
 
 ## Privacy
 
