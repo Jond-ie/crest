@@ -86,7 +86,8 @@ Sideloaded apps run in Apple's sandbox, so:
 - Smart playlists with rules, plus automatic ones (Most Played, Never Played, Hi-Res…), listening history and stats.
 - Up Next with Undo, Select and Save as Playlist. Swipe a song to add it to the queue. Keep Playing picks similar songs from your own library when the queue runs out, and nothing is sent online for it.
 - Synced lyrics, word by word when the file has them. A tag editor, and Get Info for format, bit depth, sample rate and bitrate.
-- Add music with Wi-Fi Transfer from a computer on the same network, or from the Files app on the jailbreak build.
+- Add music with Wi-Fi Transfer (a browser, or FTP on port 2121) from a computer on the same network, or from the Files app on the jailbreak build.
+- Play from Navidrome and other Subsonic servers, WebDAV folders, UPnP / DLNA media servers, and folders linked from Files (Google Drive, Dropbox, OneDrive, iCloud Drive, SMB shares). Crest downloads the original file as a song plays, so Bit-Perfect, gapless and Automix work the same.
 
 ### Everything else
 - Scrobbling to ListenBrainz and Last.fm, off until you connect an account.
@@ -128,7 +129,7 @@ Automix blends songs the way a DJ would. Albums stay gapless with it on.
 
 | Build | Tested |
 |---|---|
-| Jailbreak | 1.1.9 on iOS 16.0.3 (XR, Rootless): the Books tab, chapters, Up Next, the new menus, paste in Get Info and the built-in self-test. The RootHide build wasn't run on a phone this time. Earlier versions ran on iOS 15.8.6, 16.2, 17.5.1 and 18, and in iOS 18.6.2, 26.6.2 and 27.0.1 virtual iPhones. |
+| Jailbreak | 1.2.0 on iOS 16.0.3 (XR, Rootless). Earlier versions ran on iOS 15.8.6, 16.2, 17.5.1 and 18, and in iOS 18.6.2, 26.6.2 and 27.0.1 vphones. |
 | TrollStore | Installs and runs |
 | Sideload | A stock iPhone on iOS 27 beta: installs, plays, Wi-Fi Transfer works |
 | Big libraries | 23,000 songs scanned, leaving the app mid-scan (iOS 17.5.1) |
@@ -137,11 +138,12 @@ Automix blends songs the way a DJ would. Albums stay gapless with it on.
 
 - Some book features haven't been tried with audio playing yet: End of Chapter stopping on time, ◀◀/▶▶ between chapters, the 10-second step back, and speed across a book split into several files. Only the code and the self-test cover them so far.
 - CarPlay shows a black screen in a real car. If you try it, go to Settings → CarPlay → Share CarPlay Log and attach it to an issue.
-- Skins from 1.1.3 and earlier still open, without their pictures and fonts. The Classic (iPod) skin is gone.
+- Skins from 1.1.3 and earlier still open, without their pictures and fonts. The Classic (iPod) skin is back in 1.2.0 as a signed skin (Settings → Skins → From Crest).
 - One report of playback stopping after a song ends with the phone locked (iPhone SE 1st gen, iOS 15, TrollStore, [#14](https://github.com/Jond-ie/crest/issues/14)). 1.1.3 added a retry; not confirmed fixed.
 - One report of 1.1.0 crashing at launch after updating from 1.0.0 on iOS 18.3.1 ([#5](https://github.com/Jond-ie/crest/issues/5)). I don't know the cause yet.
 - One report of a USB DAC staying on one rate (RESAMPLED) with Bit-Perfect on. Ask Again under Signal Path asks the DAC again; not confirmed fixed. If a song shows RESAMPLED on a DAC that supports its rate, open an issue with the DAC's name.
 - Files import on the sideload build isn't confirmed on a real sideload yet. Wi-Fi Transfer works.
+- Linked folders were tested with a folder on the phone. Google Drive, Dropbox, OneDrive and SMB shares haven't been tried yet. UPnP was tested with a small test server, not yet with Plex, Jellyfin or MiniDLNA.
 
 ## Bugs and ideas
 
@@ -151,7 +153,7 @@ Quick questions, or not sure it's a bug: ask in #help on the [Discord](https://d
 
 ## Privacy
 
-No analytics, no ads. Crest only goes online if you turn on scrobbling (ListenBrainz, Last.fm) or online lyrics (LRCLIB), and both are off by default. Wi-Fi Transfer only runs while its screen is open and asks for a PIN shown on the phone.
+No analytics, no ads. Crest only goes online if you turn on scrobbling (ListenBrainz, Last.fm) or online lyrics (LRCLIB), both off by default, or add a server or linked folder yourself. Wi-Fi Transfer only runs while its screen is open and asks for a PIN shown on the phone.
 
 ## Open-source parts
 

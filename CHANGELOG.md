@@ -2,46 +2,36 @@
 
 Each version as published on the Jond_ie repo (https://jond-ie.github.io/repo/). Dates are when the package went up on the repo.
 
+## 1.2.0 (2026-12-20)
+
+- **More places to play from:** Navidrome and other Subsonic servers, WebDAV folders, UPnP / DLNA media servers, and folders linked from Files (Google Drive, Dropbox, OneDrive, iCloud Drive, SMB shares). Crest downloads the original file as a song plays, so Bit-Perfect, gapless and Automix work the same.
+- **Classic:** the whole app as a 2007 iPod classic, with a click wheel. Settings → Skins → From Crest.
+- **Sound:** Crossfeed, Loudness, Night, Channel Delay, Key, and Fidelity in Get Info (true peak, dynamic range, fake hi-res and lossy-source checks).
+- **Engine:** gapless joins stay clean when the output resamples, no gap when the sample rate changes on the speaker or Bluetooth, seeks and skips without clicks, exact seeks in Opus and server MP3s.
+- **FTP** in Wi-Fi Transfer, Romanized lyrics, Start Radio, and more. The full list is under Changelog.
+
 ## 1.1.9 (2026-12-08)
 
 **New**
 
-- **Home:** one Play All and one Shuffle All, then a stats panel: your listening time with a bar per day or month,
-  next to up to three library numbers. Choose the time (All Time, Last 7 Days, Last 30 Days, This Year) and the
-  numbers in Customize → Home. Tap the panel for Your Listening.
-- **Home:** the Last Played card is off, because the mini player already shows that song. Turn it back on in
-  Customize → Home → Shelves. Your Library now sits at the top, and Pinned shows covers like the other shelves.
-  With nothing pinned, Pinned shows a one-line tip on how to pin; × closes it for good.
-- **Audiobooks:** .m4b files are read, and a Books tab appears once you have a book. Books stay out of Albums,
-  Artists, Songs, Search, Home and the stats; they only show in Books. A book picks up where you stopped, even in
-  a book split over several files, and the player's ⋯ menu lists its chapters.
-- **Chapters in the player:** a book with chapters shows the chapter's name in the player, the mini player and on
-  the Lock Screen, and the progress bar and times cover the chapter. Up Next lists the chapters still to come (tap one
-  to go there), on the player and on the full Up Next screen, and Lyrics shows the whole chapter list.
-- **A book keeps its place:** switch to music and come back whenever you like. Only finishing a book clears its
-  place; restarting it by accident no longer does, and lots of long songs can't push it out.
-- **Book controls:** ◀◀ and ▶▶ step through chapters (◀◀ goes to the start of the chapter first). The skip
-  buttons jump 15 s back and 30 s ahead. Sleep Timer has **End of Chapter**. **Speed** (0.75× to 2×) in the ⋯ menu
-  is kept per book, and music keeps its own. After a pause of 10 minutes or more, a book steps back 10 seconds so
-  you can find your place.
-- **Up Next:** swipe up on the Up Next tray under the player to open the full Up Next screen. For a book it shows the
-  chapter you're in and how many chapters and how much time are left.
+- **Home:** one Play All and one Shuffle All, then a stats panel: your listening time with a bar per day or month, next to up to three library numbers. Choose the time (All Time, Last 7 Days, Last 30 Days, This Year) and the numbers in Customize → Home. Tap the panel for Your Listening.
+- **Home:** the Last Played card is off, because the mini player already shows that song. Turn it back on in Customize → Home → Shelves. Your Library now sits at the top, and Pinned shows covers like the other shelves. With nothing pinned, Pinned shows a one-line tip on how to pin; × closes it for good.
+- **Audiobooks:** .m4b files are read, and a Books tab appears once you have a book. Books stay out of Albums, Artists, Songs, Search, Home and the stats; they only show in Books. A book picks up where you stopped, even in a book split over several files, and the player's ⋯ menu lists its chapters.
+- **Chapters in the player:** a book with chapters shows the chapter's name in the player, the mini player and on the Lock Screen, and the progress bar and times cover the chapter. Up Next lists the chapters still to come (tap one to go there), on the player and on the full Up Next screen, and Lyrics shows the whole chapter list.
+- **A book keeps its place:** switch to music and come back whenever you like. Only finishing a book clears its place; restarting it by accident no longer does, and lots of long songs can't push it out.
+- **Book controls:** ◀◀ and ▶▶ step through chapters (◀◀ goes to the start of the chapter first). The skip buttons jump 15 s back and 30 s ahead. Sleep Timer has **End of Chapter**. **Speed** (0.75× to 2×) in the ⋯ menu is kept per book, and music keeps its own. After a pause of 10 minutes or more, a book steps back 10 seconds so you can find your place.
+- **Up Next:** swipe up on the Up Next tray under the player to open the full Up Next screen. For a book it shows the chapter you're in and how many chapters and how much time are left.
 - **Pasting works** in Get Info and every other text field (jailbreak build).
-- **Tidier ⋯ menu and Customize:** VU Meters shows only on Deck, Bookmarks only for books and long tracks, and
-  Signal Path only where the format line can't be tapped. Customize has far less explanatory text, and the Minimal
-  options show only on Minimal.
-- **Skins:** the list shows a small preview of each skin. Long-press one to edit its colours, reset it, save it as a
-  new skin, share it or delete it. Turning a skin off or resetting it can be undone for a few seconds.
+- **Tidier ⋯ menu and Customize:** VU Meters shows only on Deck, Bookmarks only for books and long tracks, and Signal Path only where the format line can't be tapped. Customize has far less explanatory text, and the Minimal options show only on Minimal.
+- **Skins:** the list shows a small preview of each skin. Long-press one to edit its colours, reset it, save it as a new skin, share it or delete it. Turning a skin off or resetting it can be undone for a few seconds.
 - **Settings** is split into pages: Look, Music, Connections and Crest.
 - **Minimal:** Hide Buttons and Cover Edge to Edge, in Customize (crest#27).
 - The selected tab in the tab bar is easier to see.
 
 **Fixed**
 
-- With **Look for New Music on Open** off, Crest still showed "Scanning…" at every launch and rebuilt the Folders
-  view, which took a long time on big libraries. It now opens straight to the saved library (crest#25).
-- **Full Bleed album pages:** long album titles are smaller and wrap to two lines instead of running off the
-  screen (crest#26).
+- With **Look for New Music on Open** off, Crest still showed "Scanning…" at every launch and rebuilt the Folders view, which took a long time on big libraries. It now opens straight to the saved library (crest#25).
+- **Full Bleed album pages:** long album titles are smaller and wrap to two lines instead of running off the screen (crest#26).
 - Changing the layout or a colour while a skin was on turned the skin off or undid your changes to it.
 - Settings didn't show a change made somewhere else (a skin, a Customize option) until you closed and reopened it.
 - The queue could be lost if Crest was closed before it finished loading your library.
@@ -54,16 +44,14 @@ Each version as published on the Jond_ie repo (https://jond-ie.github.io/repo/).
 - Jumping somewhere while paused (a chapter, a bookmark) and then closing Crest brought you back to the old spot.
 - The Bookmarks list in the ⋯ menu read from the last bookmark up, and the Sleep Timer list from 90 minutes down.
 - Tapping a book in Books while it was already loaded started it again from the beginning.
-- **Play from the Start** on a book now clears its saved place in every part of the book, so it really starts over.
-  Bookmarks stay.
+- **Play from the Start** on a book now clears its saved place in every part of the book, so it really starts over. Bookmarks stay.
 - A pinned book showed on Home and the CarPlay Home screen. On a book, the ⋯ menu says Go to Book and has no Pin.
 - Restoring a backup on a phone whose music folder sits somewhere else lost book places, bookmarks and book speeds.
 - Album EQ presets could be lost when Crest updated how it names albums.
 - If copying your library from the old version failed, Crest never tried again.
 - Dragging the Crossfade slider while a song played could make the app stutter.
 - A crash caused by running out of stack left no crash report.
-- After you saved new tags in Get Info, the player, the mini player and the Lock Screen kept the song's old title
-  until the next song.
+- After you saved new tags in Get Info, the player, the mini player and the Lock Screen kept the song's old title until the next song.
 
 ## 1.1.8 (2026-12-07)
 
@@ -189,14 +177,14 @@ Each version as published on the Jond_ie repo (https://jond-ie.github.io/repo/).
 - **CarPlay log:** if CarPlay acts up, Settings → CarPlay → Share CarPlay Log and send it in an issue.
 - **VU Meters** now also shows greyed out in the Classic player, with the reason.
 
-## 1.1.9~beta4.1
+## 1.2.0~beta4.1
 
 - **Fixed:** Beta 4 shipped with the plain fallback screens on iOS 15 to 17 (the newer look didn't load). 4.1 brings the normal screens back everywhere.
 - **VU meters in the Minimal Player:** the ⋯ menu now shows the VU Meters item greyed out with the reason (they only fit the Crest Player). It was missing on iOS 15.
 - **Files import on sideloads:** picking music in Files now shows the import and the result, and the picker accepts every audio type. Still needs testing on a real sideload.
 - **Plus Beta 4:** shuffle an artist from Search, no 50-song search limit, covers you add show right away.
 
-## 1.1.9~beta4
+## 1.2.0~beta4
 
 - **Shuffle an artist:** a shuffle button next to each artist in Search plays all their songs, from every album, in random order.
 - **More search results:** songs in Search no longer stop at 50.
@@ -204,7 +192,7 @@ Each version as published on the Jond_ie repo (https://jond-ie.github.io/repo/).
 
 Thanks to HalfManHalfDragon on Discord for these.
 
-## 1.1.9~beta3
+## 1.2.0~beta3
 
 - **Bit-Perfect mode:** your songs reach the output exactly as they are in the file, with nothing in between. Tested sample for sample. A **BIT-PERFECT** label shows when it really is, and tapping the format chips on Now Playing tells you why when it isn't (Settings → Bit-Perfect).
 - **Minimal Player:** a calm, big-type layout for Now Playing, if you prefer it (Settings → Appearance).
