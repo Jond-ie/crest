@@ -2,6 +2,24 @@
 
 Each version as published on the Jond_ie repo (https://jond-ie.github.io/repo/). Dates are when the package went up on the repo.
 
+## 1.2.1 (2026-12-23)
+
+- **WebDAV and UPnP songs** download and play again. In 1.2.0 Crest asked those servers for the wrong address.
+- **Servers on plain `http://`** with a normal domain name connect. iOS blocked them before.
+- **Interrupted syncs** keep the songs of any folder that didn't answer, and say the sync was incomplete.
+- **Server songs** play after a relaunch with Look for New Music on Open turned off.
+- **Mobile Data MP3s** play again after their download finishes, and after Remove Downloads.
+- **Fidelity** only checks a server song once the original is downloaded, never the Mobile Data MP3. Earlier results are cleared, so tap Check Fidelity again.
+- **EQ:** Undo and Redo include the graphic EQ's faders.
+- **Server audiobooks** show their chapters once downloaded.
+- **FTP** in Wi-Fi Transfer only takes a file from the device that signed in.
+- **Linked folders** read the tags of files that are already on the iPhone. Songs were listed by file name, with no artist, until they had been downloaded and the library was scanned again. ([#30](https://github.com/Jond-ie/crest/issues/30))
+- **Tags of a downloaded song** (WebDAV and linked folders) show up in the library right away.
+- **Opus `.m4a` files** show their cover. ([#30](https://github.com/Jond-ie/crest/issues/30))
+- **Song changes in Now Playing** no longer flash black with Background set to Blurred Cover. The last cover stays until the next one is ready, then fades. ([#32](https://github.com/Jond-ie/crest/issues/32))
+- **Audiobooks (`.m4b`)** in WebDAV and linked folders are listed.
+- **Server songs that come back** after going missing stay in the library with Look for New Music on Open turned off.
+
 ## 1.2.0 (2026-12-20)
 
 - **More places to play from:** Navidrome and other Subsonic servers, WebDAV folders, UPnP / DLNA media servers, and folders linked from Files (Google Drive, Dropbox, OneDrive, iCloud Drive, SMB shares). Crest downloads the original file as a song plays, so Bit-Perfect, gapless and Automix work the same.

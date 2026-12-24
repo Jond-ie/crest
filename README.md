@@ -129,7 +129,7 @@ Automix blends songs the way a DJ would. Albums stay gapless with it on.
 
 | Build | Tested |
 |---|---|
-| Jailbreak | 1.2.0 on iOS 16.0.3 (XR, Rootless). Earlier versions ran on iOS 15.8.6, 16.2, 17.5.1 and 18, and in iOS 18.6.2, 26.6.2 and 27.0.1 vphones. |
+| Jailbreak | 1.2.1 on iOS 16.0.3 (XR, Rootless). Earlier versions ran on iOS 15.8.6, 16.2, 17.5.1 and 18, and in iOS 18.6.2, 26.6.2 and 27.0.1 vphones. |
 | TrollStore | Installs and runs |
 | Sideload | A stock iPhone on iOS 27 beta: installs, plays, Wi-Fi Transfer works |
 | Big libraries | 23,000 songs scanned, leaving the app mid-scan (iOS 17.5.1) |
